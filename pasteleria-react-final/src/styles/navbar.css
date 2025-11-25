@@ -1,0 +1,52 @@
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: center;   /* Centra todo */
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.navbar-content {
+  width: 100%;
+  max-width: 1200px;     /* Igual que el hero */
+  padding: 15px 30px;    /* Padding aquí, no en la navbar */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 60px;
+  height: auto;
+}
+
+.nombre-sitio {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #e74c3c;
+}
